@@ -1,51 +1,31 @@
-# Ciao, sono Alejandro! 👋
+<p align="center">
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-it-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/banner-it-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-it-dark.svg"><img src="assets/banner-it-light.svg" alt="Alejandro (Alex). Amministratore di Sistemi e Reti · Linux, Kubernetes & GitOps" width="100%"></picture>
+</p>
 
-Benvenuto sul mio profilo GitHub! Sono uno studente e futuro **Amministratore di Sistemi e Reti (SysAdmin)**, con una forte passione per Linux, le infrastrutture *self-hosted*, la sicurezza informatica, l'automazione e l'osservabilità dei sistemi.
+<p align="center">
+  <a href="https://www.linkedin.com/in/TUO-PROFILO/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><img src="assets/pill-linkedin-light.svg" alt="LinkedIn" height="50"></picture></a>
+  <a href="https://github.com/Aleeex-lmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-github-dark.svg"><img src="assets/pill-github-light.svg" alt="GitHub" height="50"></picture></a>
+  <a href="mailto:tua-email@esempio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><img src="assets/pill-email-light.svg" alt="Email" height="50"></picture></a>
+</p>
 
-Ho creato questo profilo con un obiettivo chiaro e intenzionale: **documentare progetti tecnici, configurazioni, appunti operativi e percorsi di sperimentazione interamente in italiano**. Per me non è solo una scelta estetica o linguistica, ma un modo concreto per dimostrare a team, aziende e organizzazioni che posso leggere documentazione, scrivere guide, gestire *issue* e collaborare in italiano con precisione tecnica.
+<p align="center">
+  <b>Italiano</b> · <a href="README.es.md">Español</a> · <a href="README.en.md">English</a>
+</p>
 
----
+## Su di me
 
-### 👨‍💻 Chi sono e il mio approccio al lavoro
-Mi piace capire cosa succede davvero *sotto il cofano*. Quando un servizio non risponde, un *deploy* si blocca o un nodo mostra latenza anomala, parto quasi sempre dai dati diretti: log di sistema, unità `systemd`, stato dei socket, regole di rete e manifest dichiarativi.
+Studente e futuro Amministratore di Sistemi e Reti (ASIR), focalizzato su Linux, infrastrutture *self-hosted*, sicurezza e automazione. Gestisco e metto in sicurezza server multi-nodo con Nginx, PHP-FPM, PostgreSQL, Redis, VPN overlay e regole `nftables`, e automatizzo backup e verifiche con `restic` e timer `systemd`.
 
-Cerco di applicare tre principi in ogni repository:
-- **Riproducibilità:** configurazioni il più possibile tracciabili, versionate e facili da riapplicare.
-- **Sicurezza per impostazione predefinita:** superfici d'attacco ridotte, crittografia dove serve e separazione chiara dei privilegi.
-- **Chiarezza documentale:** spiegare non solo *cosa* è stato cambiato, ma *perché* quella scelta ha senso in quel contesto.
+Nel laboratorio personale lavoro con Kubernetes e GitOps tramite Argo CD, analisi comparativa su kernel e filesystem (Btrfs vs ext4) e ambienti Linux riproducibili. Ho scelto di tenere questo profilo interamente in italiano per dimostrare la mia capacità di documentare, comunicare e collaborare tecnicamente in questa lingua.
 
----
+## Stack
 
-### 🛠️ Competenze e Stack Tecnologico
+| Area | Strumenti |
+|---|---|
+| **Sistemi e Reti** | `Debian` · `Ubuntu Server` · `Arch Linux / CachyOS` · `systemd` · `nftables` · `Tailscale / Headscale` |
+| **Web, DB e Cache** | `Nginx` · `PHP-FPM` · `PostgreSQL` · `MySQL` · `Redis` · `Cloudflare Tunnels` |
+| **GitOps e Automazione** | `Docker` · `Kubernetes` · `Argo CD` · `restic` · `Bash` · `Git` |
 
-- **Sistemi Operativi:** Linux (Arch Linux / CachyOS, Debian, Ubuntu Server), gestione multi-kernel e tuning di base
-- **Container & GitOps:** Docker, Kubernetes, Argo CD, gestione dichiarativa di applicazioni e configurazioni
-- **Web, Reverse Proxy & Database:** Nginx, PHP-FPM, PostgreSQL, MySQL, Redis, esposizione controllata tramite tunnel
-- **Reti, Accesso & Sicurezza:** VPN mesh/overlay (Tailscale / Headscale), firewall (`nftables`), `fail2ban`, TLS/SSL, *hardening* SSH, principio del minimo privilegio
-- **Backup, Storage & Automazione:** `restic`, `systemd` timers, scripting Bash, Git, attenzione alle differenze pratiche tra filesystem (es. Btrfs vs ext4)
-- **Postazione di lavoro:** Hyprland (Wayland), Alacritty, Zsh, flusso orientato a terminale e controllo fine dell'ambiente
+## Contatti
 
----
-
-### 🚀 Aree di Progetto e Sperimentazione
-
-- **Infrastrutture Multi-Server & Hardening:** Progettazione, messa in sicurezza e manutenzione di server Linux orientati a servizi applicativi, con connessioni cifrate, caching, regole di firewall e piani di backup automatizzati con verifica del ripristino.
-- **Kubernetes & Continuous Delivery (GitOps):** Sperimentazione su cluster single-node con riconciliazione continua tramite Argo CD, organizzazione dei repository per ambienti/servizi e attenzione alla manutenibilità dei manifest.
-- **Benchmark & Analisi Prestazionale:** Confronti pratici tra configurazioni di kernel, filesystem e parametri di concorrenza per distinguere i colli di bottiglia reali dalle micro-ottimizzazioni marginali.
-- **Documentazione Tecnica & Lingua Italiana:** Traduzione, riscrittura e cura di `README`, procedure operative e glossari in italiano per mantenere un registro professionale e comprensibile.
-
----
-
-### 📂 Cosa troverai in questo account
-- **Guide passo-passo** per installazione, configurazione e *troubleshooting* iniziale.
-- **File di configurazione e manifest** commentati in italiano, pensati per essere ispezionati e adattati.
-- **Storico di commit leggibile**, con messaggi coerenti e attenzione alle modifiche incrementali.
-
----
-
-### 🤝 Come possiamo collaborare
-Se stai valutando un profilo junior/entry-level per ruoli di amministrazione di sistemi, supporto infrastrutturale, DevOps o *site reliability*, oppure se vuoi confrontarti su Linux e automazione, questo account è una finestra diretta sul mio modo di lavorare.
-
-- **Email:** *(inserisci la tua email professionale)*
-- **LinkedIn:** *(inserisci il link al tuo profilo)*
-- **Portfolio / Note aggiuntive:** *(opzionale)*
+Scrivimi a [tua-email@esempio.com](mailto:tua-email@esempio.com) oppure consulta il mio profilo su [LinkedIn](https://www.linkedin.com/in/TUO-PROFILO/). Documentazione, manifest e *commit* in italiano saranno pubblicati qui su [GitHub](https://github.com/Aleeex-lmd) mano a mano che preparo i repository.
