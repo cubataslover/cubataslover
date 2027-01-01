@@ -2,6 +2,9 @@
 
 ## 👨‍💻 Su di me
 
+
+</div>
+
 <p><strong>SysAdmin Junior (ASIR)</strong> focalizzato su Linux, reti, sicurezza e containerizzazione, abituato a lavorare in autonomia su server reali, ambienti <em>self-hosted</em> e documentazione tecnica.</p>
 
 <p>Durante il percorso presso l'<strong>IES Gonzalo Nazareno</strong> ho maturato competenze pratiche su installazione e amministrazione di sistemi operativi, infrastrutture cloud (<strong>OpenStack</strong> via VPN), gestione di database relazionali e <em>caching</em>, configurazione di servizi di rete, <em>reverse proxy</em> e sicurezza perimetrale, alta disponibilità, <em>backup</em> automatizzati con verifiche di integrità e <em>troubleshooting</em> empirico basato su log, socket e unità di sistema.</p>
@@ -10,7 +13,6 @@
 
 <p>Ho scelto di tenere questo profilo interamente in italiano per dimostrare capacità di comprensione, scrittura e collaborazione tecnica in questa lingua.</p>
 
-</div>
 
 ## 🔍 Cosa curo nei sistemi
 
