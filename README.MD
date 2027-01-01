@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/TUO-PROFILO/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><img src="assets/pill-linkedin-light.svg" alt="LinkedIn" height="50"></picture></a>
-  <a href="https://github.com/Aleeex-lmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-github-dark.svg"><img src="assets/pill-github-light.svg" alt="GitHub" height="50"></picture></a>
+  <a href="https://github.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-github-dark.svg"><img src="assets/pill-github-light.svg" alt="GitHub" height="50"></picture></a>
   <a href="mailto:tua-email@esempio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><img src="assets/pill-email-light.svg" alt="Email" height="50"></picture></a>
 </p>
 
@@ -24,4 +24,4 @@ Nel laboratorio personale lavoro con Kubernetes e GitOps tramite Argo CD, analis
 
 ## Contatti
 
-Scrivimi a [tua-email@esempio.com](mailto:tua-email@esempio.com) oppure consulta il mio profilo su [LinkedIn](https://www.linkedin.com/in/TUO-PROFILO/). Documentazione, manifest e *commit* in italiano saranno pubblicati qui su [GitHub](https://github.com/Aleeex-lmd) mano a mano che preparo i repository.
+Scrivimi a [tua-email@esempio.com](mailto:tua-email@esempio.com) oppure consulta il mio profilo su [LinkedIn](https://www.linkedin.com/in/TUO-PROFILO/). Documentazione, manifest e *commit* in italiano saranno pubblicati qui su GitHub mano a mano che preparo i repository.
