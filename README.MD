@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://github.com/cubataslover">🐙 GitHub</a>
-</p>
-
 ## 👨‍💻 Su di me
 
 **SysAdmin Junior (ASIR)** focalizzato su Linux, reti, sicurezza e containerizzazione, abituato a lavorare in autonomia su server reali, ambienti *self-hosted* e documentazione tecnica.
